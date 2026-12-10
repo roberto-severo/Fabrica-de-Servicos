@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Opção 3 — Telhado de fábrica</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2B2622}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 880px; height: 560px; display: flex; flex-direction: column; font-family: 'Fraunces', Georgia, serif; background: #EFEFEC">
+  <div style="height: 340px; display: flex; align-items: center; justify-content: center; gap: 26px">
+    <svg width="140" height="112" viewBox="0 0 100 80" role="img" aria-label="Símbolo: fábrica com telhado em dente de serra e uma faísca">
+      <path d="M6 74 V42 L28 27 V42 L50 27 V42 L72 27 V74 Z" fill="#2B2622"></path>
+      <rect x="78" y="20" width="11" height="54" rx="1.5" fill="#2B2622"></rect>
+      <path d="M83.5 1 Q84.8 7.7 91.5 9 Q84.8 10.3 83.5 17 Q82.2 10.3 75.5 9 Q82.2 7.7 83.5 1 Z" fill="{{accent}}"></path>
+      <path d="M33 74 V60 a6 6 0 0 1 12 0 V74 Z" fill="{{accent}}"></path>
+    </svg>
+    <div style="display: flex; flex-direction: column; gap: 0">
+      <div style="font-size: 70px; font-weight: 600; line-height: 1; letter-spacing: -1px; color: #2B2622">Fábrica</div>
+      <div style="font-size: 38px; font-style: italic; font-weight: 400; line-height: 1.15; color: #2B2622">de Serviços</div>
+    </div>
+  </div>
+  <div style="height: 220px; display: flex">
+    <div style="flex: 2; background: #2B2622; display: flex; align-items: center; justify-content: center; gap: 16px">
+      <svg width="70" height="56" viewBox="0 0 100 80" aria-hidden="true">
+        <path d="M6 74 V42 L28 27 V42 L50 27 V42 L72 27 V74 Z" fill="#FFFFFF"></path>
+        <rect x="78" y="20" width="11" height="54" rx="1.5" fill="#FFFFFF"></rect>
+        <path d="M83.5 1 Q84.8 7.7 91.5 9 Q84.8 10.3 83.5 17 Q82.2 10.3 75.5 9 Q82.2 7.7 83.5 1 Z" fill="{{accent}}"></path>
+        <path d="M33 74 V60 a6 6 0 0 1 12 0 V74 Z" fill="{{accent}}"></path>
+      </svg>
+      <div style="display: flex; flex-direction: column">
+        <div style="font-size: 34px; font-weight: 600; line-height: 1; color: #FFFFFF">Fábrica</div>
+        <div style="font-size: 19px; font-style: italic; font-weight: 400; line-height: 1.2; color: #FFFFFF">de Serviços</div>
+      </div>
+    </div>
+    <div style="flex: 1; background: {{accent}}; display: flex; align-items: center; justify-content: center">
+      <div style="width: 120px; height: 120px; border-radius: 28px; background: #2B2622; display: flex; align-items: center; justify-content: center">
+        <svg width="80" height="64" viewBox="0 0 100 80" role="img" aria-label="Ícone do app">
+          <path d="M6 74 V42 L28 27 V42 L50 27 V42 L72 27 V74 Z" fill="#FFFFFF"></path>
+          <rect x="78" y="20" width="11" height="54" rx="1.5" fill="#FFFFFF"></rect>
+          <path d="M83.5 1 Q84.8 7.7 91.5 9 Q84.8 10.3 83.5 17 Q82.2 10.3 75.5 9 Q82.2 7.7 83.5 1 Z" fill="{{accent}}"></path>
+          <path d="M33 74 V60 a6 6 0 0 1 12 0 V74 Z" fill="{{accent}}"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E8A33D","options":["#E8A33D","#E05A3A","#4FA3D9","#8BC34A"]},"$preview":{"width":880,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#E8A33D' };
+  }
+}
+</script>
+</body>
+</html>

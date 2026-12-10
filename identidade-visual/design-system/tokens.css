@@ -1,0 +1,22 @@
+/* Fábrica de Serviços — gerado de tokens.json */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap');
+:root {
+  --navy-900: #0F2A4A;
+  --navy-700: #1D4170;
+  --orange-500: #F26B1D;
+  --orange-700: #B4470C;
+  --surface-0: #FFFFFF;
+  --surface-100: #F4F1EC;
+  --line: #D9D3C9;
+  --ink: var(--navy-900);
+  --ink-muted: #4A5A6E;
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-12: 48px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 28px;
+}
