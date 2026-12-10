@@ -1,0 +1,1 @@
+Logo oficial da Fábrica de Serviços: engrenagem laranja (#F26B1D), disco navy (#0F2A4A) e sinal de concluído branco, com o nome "FÁBRICA / DE SERVIÇOS" em Space Grotesk convertido em curvas. Use os arquivos como estão, sem redesenhar; versões negativas para fundos escuros, monocromática para uma cor só.

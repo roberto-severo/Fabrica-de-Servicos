@@ -13,4 +13,12 @@ Páginas:
 7. Broches (pin recortado, botton, pin quadrado, pin de lapela)
 8. Modelo 3D do símbolo (espessura 12% do diâmetro; acrílico, MDF ou impressão 3D)
 
-A pasta [`fontes-do-canvas/`](fontes-do-canvas/) guarda o código de cada página como está no canvas, para referência e para recriar o manual se preciso. As imagens dentro dele apontam para arquivos do próprio canvas; os mesmos logos estão em [`../logos/`](../logos/).
+## Fonte versionada
+
+A pasta [`fonte/`](fonte/) guarda o canvas completo, exatamente como está no Claude:
+
+- `canvas.json` — índice: ordem, posição e título das páginas
+- `*.dc.html` — uma página por arquivo (`Main` é a capa)
+- `ds/fabricadeservicos/tokens.json` — cópia do design system instalada no canvas
+
+As imagens dentro das páginas apontam para arquivos guardados no próprio canvas (`/_blob/...`); os mesmos logos estão em [`../logos/`](../logos/). Veja como versionar em [`../VERSIONAMENTO.md`](../VERSIONAMENTO.md).

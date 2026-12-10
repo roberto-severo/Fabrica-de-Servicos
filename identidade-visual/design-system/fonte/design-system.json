@@ -1,0 +1,92 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Logos": {
+      "files": {
+        "icone-app.svg": {
+          "blob": "e4f4f9de8c6c454f2dcfe1f8d7eac2a7",
+          "name": "icone-app.svg",
+          "size": 557,
+          "type": "image/svg+xml"
+        },
+        "logo-horizontal-negativo.svg": {
+          "blob": "5fd42da2ad5da7f291e791ed8c900f56",
+          "name": "logo-horizontal-negativo.svg",
+          "size": 11694,
+          "type": "image/svg+xml"
+        },
+        "logo-horizontal.svg": {
+          "blob": "94dc8ec78fe46c14d63c97814c55da26",
+          "name": "logo-horizontal.svg",
+          "size": 11694,
+          "type": "image/svg+xml"
+        },
+        "logo-vertical-negativo.svg": {
+          "blob": "c81d1576f4659e1b4732a0cad7bea542",
+          "name": "logo-vertical-negativo.svg",
+          "size": 12802,
+          "type": "image/svg+xml"
+        },
+        "logo-vertical.svg": {
+          "blob": "4e5719e0361d71128ee7fac3caac8abd",
+          "name": "logo-vertical.svg",
+          "size": 12802,
+          "type": "image/svg+xml"
+        },
+        "simbolo-monocromatico.svg": {
+          "blob": "79f7e1a79c9ae762f8513a6562bfecb5",
+          "name": "simbolo-monocromatico.svg",
+          "size": 495,
+          "type": "image/svg+xml"
+        },
+        "simbolo-negativo.svg": {
+          "blob": "298a39450911fe9819c48da47d46eb78",
+          "name": "simbolo-negativo.svg",
+          "size": 495,
+          "type": "image/svg+xml"
+        },
+        "simbolo.svg": {
+          "blob": "2e672cb29adb44d89a1f90c5f14866af",
+          "name": "simbolo.svg",
+          "size": 495,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "logo-horizontal.svg",
+        "logo-horizontal-negativo.svg",
+        "logo-vertical.svg",
+        "logo-vertical-negativo.svg",
+        "simbolo.svg",
+        "simbolo-negativo.svg",
+        "simbolo-monocromatico.svg",
+        "icone-app.svg"
+      ],
+      "tile": "l"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-12-10T23:22:00Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Logos"
+  ],
+  "lastChange": {
+    "at": "2026-12-10T23:22:00Z",
+    "by": "Roberto",
+    "note": "Design system criado a partir do logo escolhido (opção 1, engrenagem).",
+    "via": "Claude chat"
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "FabricaDeServicos",
+  "sections": {},
+  "title": "Fábrica de Serviços"
+}
