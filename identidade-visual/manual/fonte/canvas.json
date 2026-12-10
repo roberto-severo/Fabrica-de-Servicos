@@ -1,0 +1,13 @@
+{"v":3,"createdOnFiles":{"v":1,"at":"2026-12-10T23:24:00Z"},"title":"Manual de identidade visual — Fábrica de Serviços","launch":{"view":"canvas"},"pages":[],
+"boards":{
+"Main.dc.html":{"x":0,"y":0,"w":1200,"h":800,"title":"01 Capa"},
+"Logo.dc.html":{"x":1280,"y":0,"w":1200,"h":800,"title":"02 Logo e versões"},
+"Cores.dc.html":{"x":2560,"y":0,"w":1200,"h":800,"title":"03 Cores e tipografia"},
+"Papelaria.dc.html":{"x":3840,"y":0,"w":1200,"h":800,"title":"04 Papelaria"},
+"Canetas.dc.html":{"x":0,"y":920,"w":1200,"h":800,"title":"05 Canetas"},
+"Camisetas.dc.html":{"x":1280,"y":920,"w":1200,"h":800,"title":"06 Camisetas"},
+"Broches.dc.html":{"x":2560,"y":920,"w":1200,"h":800,"title":"07 Broches"},
+"Modelo3D.dc.html":{"x":3840,"y":920,"w":1200,"h":800,"title":"08 Modelo 3D","is_interactive":true}},
+"order":["Main.dc.html","Logo.dc.html","Cores.dc.html","Papelaria.dc.html","Canetas.dc.html","Camisetas.dc.html","Broches.dc.html","Modelo3D.dc.html"],
+"notes":{"titulo":{"x":0,"y":-280,"text":"Manual de identidade visual — Fábrica de Serviços","kind":"title1","maxW":5040}},
+"designSystems":[{"title":"Fábrica de Serviços","namespace":"fabricadeservicos","artifact":"https://claude.ai/artifact/Nw8xkBXe4fqvqQp37T1tDn","version":"1796944957-dc8d","copiedAt":"2026-12-10T23:24:00Z"}]}

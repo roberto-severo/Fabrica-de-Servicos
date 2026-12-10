@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Opção 1 — Engrenagem</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0F2A4A}a:hover{color:#081a30}
+</style>
+</helmet>
+<div style="width: 880px; height: 560px; display: flex; flex-direction: column; font-family: 'Space Grotesk', system-ui, sans-serif; background: #F4F1EC">
+  <div style="height: 340px; display: flex; align-items: center; justify-content: center; gap: 28px">
+    <svg width="128" height="128" viewBox="0 0 100 100" role="img" aria-label="Símbolo: engrenagem com sinal de concluído">
+      <circle cx="50" cy="50" r="39" fill="none" stroke="{{accent}}" stroke-width="14" stroke-dasharray="10.2 10.2"></circle>
+      <circle cx="50" cy="50" r="33" fill="#0F2A4A"></circle>
+      <path d="M36 51 L46 61 L65 40" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <div style="font-size: 64px; font-weight: 700; line-height: 1; letter-spacing: -1px; color: #0F2A4A">FÁBRICA</div>
+      <div style="font-size: 26px; font-weight: 500; line-height: 1.1; letter-spacing: 6px; color: #0F2A4A">DE SERVIÇOS</div>
+    </div>
+  </div>
+  <div style="height: 220px; display: flex">
+    <div style="flex: 2; background: #0F2A4A; display: flex; align-items: center; justify-content: center; gap: 16px">
+      <svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="39" fill="none" stroke="{{accent}}" stroke-width="14" stroke-dasharray="10.2 10.2"></circle>
+        <circle cx="50" cy="50" r="33" fill="#FFFFFF"></circle>
+        <path d="M36 51 L46 61 L65 40" fill="none" stroke="#0F2A4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <div style="font-size: 32px; font-weight: 700; line-height: 1; color: #FFFFFF">FÁBRICA</div>
+        <div style="font-size: 13px; font-weight: 500; letter-spacing: 3px; color: #FFFFFF">DE SERVIÇOS</div>
+      </div>
+    </div>
+    <div style="flex: 1; background: {{accent}}; display: flex; align-items: center; justify-content: center">
+      <div style="width: 120px; height: 120px; border-radius: 28px; background: #FFFFFF; display: flex; align-items: center; justify-content: center">
+        <svg width="84" height="84" viewBox="0 0 100 100" role="img" aria-label="Ícone do app">
+          <circle cx="50" cy="50" r="39" fill="none" stroke="{{accent}}" stroke-width="14" stroke-dasharray="10.2 10.2"></circle>
+          <circle cx="50" cy="50" r="33" fill="#0F2A4A"></circle>
+          <path d="M36 51 L46 61 L65 40" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F26B1D","options":["#F26B1D","#F2B21D","#2BB3A3","#E5484D"]},"$preview":{"width":880,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#F26B1D' };
+  }
+}
+</script>
+</body>
+</html>
