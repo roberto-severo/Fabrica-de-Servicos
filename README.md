@@ -8,6 +8,7 @@ Documentos e materiais da empresa Fábrica de Serviços.
 
 | pasta | o que tem |
 | --- | --- |
+| [`documentos/`](documentos/) | documentos em Word (.docx): Design System e Manual de Identidade Visual |
 | [`identidade-visual/`](identidade-visual/) | marca: logos, cores, tipografia, design system e manual de identidade visual |
 | [`identidade-visual/logos/`](identidade-visual/logos/) | logo oficial em SVG (vetor) e PNG |
 | [`identidade-visual/design-system/`](identidade-visual/design-system/) | tokens (`tokens.json`, `tokens.css`) e, em `fonte/`, o design system completo como está no Claude |

@@ -11,7 +11,7 @@ Os dois documentos vivem no Claude (onde são editados) e têm uma cópia fiel a
 
 1. Faça a mudança no Claude (pedindo ao Claude ou editando direto no artifact).
 2. Peça ao Claude: **"sincronize o design system e o manual com o GitHub"**.
-3. O Claude baixa a versão atual dos arquivos, atualiza as pastas `fonte/`, regenera o que for derivado (`design-system/tokens.json`, `tokens.css`, logos em PNG) e abre um pull request com a descrição do que mudou.
+3. O Claude baixa a versão atual dos arquivos, atualiza as pastas `fonte/`, regenera o que for derivado (`design-system/tokens.json`, `tokens.css`, logos em PNG, imagens do manual e os documentos Word) e abre um pull request com a descrição do que mudou.
 4. Revise o pull request e faça o merge. Cada merge vira uma versão no histórico, e o [`CHANGELOG.md`](CHANGELOG.md) resume as mudanças.
 
 ## Fonte da verdade
