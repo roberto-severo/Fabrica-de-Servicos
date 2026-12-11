@@ -13,6 +13,7 @@ Documentos e materiais da empresa Fábrica de Serviços.
 | [`identidade-visual/design-system/`](identidade-visual/design-system/) | tokens (`tokens.json`, `tokens.css`) e, em `fonte/`, o design system completo como está no Claude |
 | [`identidade-visual/manual/`](identidade-visual/manual/) | manual de identidade visual: papelaria, canetas, camisetas, broches e modelo 3D |
 | [`identidade-visual/opcoes-de-logo/`](identidade-visual/opcoes-de-logo/) | as 3 opções de logo estudadas (a escolhida foi a 1, Engrenagem) |
+| [`identidade-visual/documentos/`](identidade-visual/documentos/) | design system e manual de identidade visual em Word (.docx) |
 | [`identidade-visual/VERSIONAMENTO.md`](identidade-visual/VERSIONAMENTO.md) | como registrar mudanças no design system e no manual |
 | [`identidade-visual/CHANGELOG.md`](identidade-visual/CHANGELOG.md) | histórico de versões da identidade visual |
 

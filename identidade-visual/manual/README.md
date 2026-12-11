@@ -13,6 +13,8 @@ Páginas:
 7. Broches (pin recortado, botton, pin quadrado, pin de lapela)
 8. Modelo 3D do símbolo (espessura 12% do diâmetro; acrílico, MDF ou impressão 3D)
 
+As 8 páginas também estão em imagem (PNG, 2400 × 1600) em [`imagens/`](imagens/), e em Word em [`../documentos/`](../documentos/).
+
 ## Fonte versionada
 
 A pasta [`fonte/`](fonte/) guarda o canvas completo, exatamente como está no Claude:
