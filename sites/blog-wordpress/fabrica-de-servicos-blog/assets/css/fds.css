@@ -367,3 +367,16 @@ html[data-tema="escuro"] .fds-footer { background: #071629; border-top: 1px soli
   .fds-theme-switch span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(1px, 1px, 1px, 1px); white-space: nowrap; }
   .fds-theme-switch button { padding: 6px 9px; }
 }
+
+/* ---------- Seletor de categorias ---------- */
+.fds-cats { margin: -4px 0 24px; }
+.fds-cats ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.fds-cats a {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 36px; box-sizing: border-box; padding: 0 14px;
+  border: 1px solid var(--fds-border); border-radius: var(--fds-radius-sm); background: var(--fds-card);
+  color: var(--fds-ink); font: 500 13.5px var(--fds-display); text-decoration: none;
+}
+.fds-cats a:hover { border-color: var(--fds-accent); color: var(--fds-link); }
+.fds-cats a[aria-current="page"] { background: var(--fds-strong-bg); color: var(--fds-strong-ink); border-color: transparent; }
+.fds-cats__n { font-size: 12px; color: var(--fds-muted); }
+.fds-cats a[aria-current="page"] .fds-cats__n { color: inherit; opacity: .8; }

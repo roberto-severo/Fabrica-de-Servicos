@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FDS_BLOG_VERSION', '0.1.2' );
+define( 'FDS_BLOG_VERSION', '0.1.3' );
 
 /* ---------------------------------------------------------------------------
  * Configuração e recursos
@@ -186,6 +186,40 @@ function fds_blog_grouped_html( $posts ) {
 }
 
 /**
+ * Seletor de categorias: "Todos" e uma entrada por categoria com artigos.
+ * A categoria padrão (Sem categoria) fica de fora.
+ */
+function fds_blog_categorias_html() {
+	$ordem = array( 'eventos', 'podcast', 'arquitetura-corporativa', 'the-open-group', 'inteligencia-artificial', 'servicos' );
+	$cats  = get_categories( array(
+		'hide_empty' => true,
+		'exclude'    => array( (int) get_option( 'default_category' ) ),
+	) );
+	if ( empty( $cats ) ) {
+		return '';
+	}
+	usort( $cats, function ( $a, $b ) use ( $ordem ) {
+		$ia = array_search( $a->slug, $ordem, true );
+		$ib = array_search( $b->slug, $ordem, true );
+		$ia = false === $ia ? 99 : $ia;
+		$ib = false === $ib ? 99 : $ib;
+		return $ia === $ib ? strcasecmp( $a->name, $b->name ) : $ia - $ib;
+	} );
+	$atual = is_category() ? (int) get_queried_object_id() : 0;
+	$todos = is_home() || is_front_page();
+	$out   = '<nav class="fds-cats" aria-label="Categorias"><ul>';
+	$out  .= '<li><a href="' . esc_url( home_url( '/' ) ) . '"' . ( $todos ? ' aria-current="page"' : '' ) . '>Todos</a></li>';
+	foreach ( $cats as $c ) {
+		$out .= '<li><a href="' . esc_url( get_category_link( $c ) ) . '"' . ( $atual === (int) $c->term_id ? ' aria-current="page"' : '' ) . '>'
+			. esc_html( $c->name ) . '<span class="fds-cats__n">' . (int) $c->count . '</span></a></li>';
+	}
+	return $out . '</ul></nav>';
+}
+
+/** [fds_categorias] — o mesmo seletor, para usar em qualquer template. */
+add_shortcode( 'fds_categorias', 'fds_blog_categorias_html' );
+
+/**
  * [fds_lista titulo="Artigos recentes"] — posts da consulta principal
  * (início, etiqueta, categoria, data, busca), agrupados por mês, com
  * alternância lista/grade e paginação.
@@ -199,7 +233,8 @@ add_shortcode( 'fds_lista', function ( $atts ) {
 		. '<div class="fds-toggle" role="group" aria-label="Forma de exibir">'
 		. '<button type="button" data-fds-view="list" aria-pressed="true">' . fds_blog_icon( 'list' ) . 'Lista</button>'
 		. '<button type="button" data-fds-view="grid" aria-pressed="false">' . fds_blog_icon( 'grid' ) . 'Grade</button>'
-		. '</div></div>';
+		. '</div></div>'
+		. fds_blog_categorias_html();
 
 	if ( empty( $wp_query->posts ) ) {
 		$out .= '<p>Nenhum artigo por aqui ainda.</p></section>';
