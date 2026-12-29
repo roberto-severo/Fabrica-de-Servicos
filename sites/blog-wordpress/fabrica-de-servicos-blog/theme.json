@@ -1,0 +1,79 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": { "contentSize": "720px", "wideSize": "1104px" },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "navy-900", "color": "#0F2A4A", "name": "Navy" },
+        { "slug": "navy-700", "color": "#1D4170", "name": "Navy de apoio" },
+        { "slug": "orange-500", "color": "#F26B1D", "name": "Laranja" },
+        { "slug": "orange-700", "color": "#B4470C", "name": "Laranja para texto" },
+        { "slug": "surface-0", "color": "#FFFFFF", "name": "Branco" },
+        { "slug": "surface-100", "color": "#F4F1EC", "name": "Off-white" },
+        { "slug": "line", "color": "#D9D3C9", "name": "Linha" },
+        { "slug": "ink-muted", "color": "#4A5A6E", "name": "Texto secundário" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "display",
+          "name": "Space Grotesk",
+          "fontFamily": "\"Space Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+          "fontFace": [
+            { "fontFamily": "Space Grotesk", "fontWeight": "300 700", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/SpaceGrotesk-latin-var.woff2" ] }
+          ]
+        },
+        {
+          "slug": "body",
+          "name": "Inter",
+          "fontFamily": "\"Inter\", \"Helvetica Neue\", Arial, sans-serif",
+          "fontFace": [
+            { "fontFamily": "Inter", "fontWeight": "100 900", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/Inter-latin-var.woff2" ] }
+          ]
+        }
+      ],
+      "fontSizes": [
+        { "slug": "caption", "size": "13px", "name": "Legenda" },
+        { "slug": "body", "size": "16px", "name": "Texto" },
+        { "slug": "lead", "size": "19px", "name": "Destaque" },
+        { "slug": "h2", "size": "28px", "name": "Título 2" },
+        { "slug": "h1", "size": "40px", "name": "Título 1" },
+        { "slug": "display", "size": "56px", "name": "Display" }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "2", "size": "8px", "name": "8" },
+        { "slug": "4", "size": "16px", "name": "16" },
+        { "slug": "6", "size": "24px", "name": "24" },
+        { "slug": "12", "size": "48px", "name": "48" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "var(--fds-bg)", "text": "var(--fds-ink)" },
+    "typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "16px", "lineHeight": "1.55" },
+    "spacing": { "blockGap": "0px", "padding": { "left": "0px", "right": "0px" } },
+    "elements": {
+      "link": { "color": { "text": "var(--fds-link)" } },
+      "heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "700" } }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Cabeçalho", "area": "header" },
+    { "name": "aviso", "title": "Faixa de aviso", "area": "uncategorized" },
+    { "name": "footer", "title": "Rodapé", "area": "footer" }
+  ],
+  "customTemplates": [
+    { "name": "page-arquivo", "title": "Arquivo (todos os artigos por mês)", "postTypes": [ "page" ] }
+  ]
+}

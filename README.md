@@ -16,6 +16,7 @@ Documentos e materiais da empresa Fábrica de Serviços.
 | [`identidade-visual/opcoes-de-logo/`](identidade-visual/opcoes-de-logo/) | as 3 opções de logo estudadas (a escolhida foi a 1, Engrenagem) |
 | [`identidade-visual/VERSIONAMENTO.md`](identidade-visual/VERSIONAMENTO.md) | como registrar mudanças no design system e no manual |
 | [`identidade-visual/CHANGELOG.md`](identidade-visual/CHANGELOG.md) | histórico de versões da identidade visual |
+| [`sites/blog-wordpress/`](sites/blog-wordpress/) | tema WordPress do blog (fabricadeservicos.com.br/blog) |
 
 ## Regra da casa
 
