@@ -15,4 +15,4 @@ Detalhes de uso em [`fabrica-de-servicos-blog/readme.txt`](fabrica-de-servicos-b
 
 Compacte a pasta `fabrica-de-servicos-blog` em .zip e envie em Aparência > Temas > Adicionar novo > Enviar tema.
 
-Versão no ar: 0.1.2.
+Versão no ar: 0.1.3.

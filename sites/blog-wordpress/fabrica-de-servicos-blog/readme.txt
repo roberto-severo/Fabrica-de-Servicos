@@ -11,6 +11,7 @@ Tema de blocos para o blog da Fábrica de Serviços, com logo, cores e fontes
 * Início: "Destaques" em cartões, 3 por vez, com setas. Mostra os posts fixados; sem posts fixados, mostra os mais recentes.
 * "Artigos recentes" agrupados por mês, com alternância Lista / Grade (a escolha fica guardada no navegador do leitor).
 * Post: título grande, etiquetas, data, tempo de leitura, sumário "Nesta página" fixo à direita (gerado dos subtítulos H2/H3), âncoras "#" nos subtítulos, anterior/próximo e comentários.
+* Seletor de categorias ("Todos" + uma por categoria) acima da lista de artigos, no início e nas páginas de categoria.
 * Páginas de etiqueta, categoria, data e busca no mesmo formato da lista.
 * Modelo de página "Arquivo (todos os artigos por mês)".
 * Rodapé navy com o logo em versão negativa e link para o RSS.
